@@ -7,6 +7,7 @@
 - [USWDS Overview](USWDS-Overview)
 - [Design Tokens](Design-Tokens)
 - [Tailwind CSS Plugin](USWDS-Tailwind-CSS-Plugin)
+- [APL personas](https://github.com/user-attachments/files/16703164/APL.personas.pdf)
 
 ### Project Management
 
