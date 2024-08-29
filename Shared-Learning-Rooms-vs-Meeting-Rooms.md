@@ -12,6 +12,7 @@
 * A/V technology, often for interviews
 * Only at Central Library location but will be in other locations in the future
 * Users will try to book all day
+* If the reserving party is more than 15 minutes late, they forfeit the reservation
 
 # Meeting rooms
 
