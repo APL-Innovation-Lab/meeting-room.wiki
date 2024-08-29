@@ -6,7 +6,7 @@
 * Rooms hold between 4-10 people.
 * Request from 15 minutes up to a 2-hour block of time
 * Rooms can be booked up to 2 weeks and not less than 2 hours in advance
-* Individuals can make 1 reservation per day and up to 5 reservations per month
+* Individuals can make 1 reservation per day and up to 5 reservations per month (this is not currently enforced)
 * Beverages with lids are allowed, food is not allowed
 * If the reserving party is more than 15 minutes late, they forfeit the reservation
 * A/V technology, often for interviews
