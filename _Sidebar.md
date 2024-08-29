@@ -8,6 +8,7 @@
 - [Design Tokens](Design-Tokens)
 - [Tailwind CSS Plugin](USWDS-Tailwind-CSS-Plugin)
 
-### Project Management (?)
+### Project Management
 
-- [Shared Learning Rooms vs Meeting Rooms](Shared Learning Rooms vs Meeting Rooms)
+[Shared Learning Rooms vs Meeting Rooms](https://github.com/APL-Innovation-Lab/meeting-room-prototype/wiki/Shared-Learning-Rooms-vs-Meeting-Rooms)
+
