@@ -23,7 +23,7 @@ git clone git@github.com:APL-Innovation-Lab/meeting-room-prototype
 
 ## Setup
 
-You'll need a Mapbox API token to run this project (`VITE_APP_MAPBOX_TOKEN` in your `.env` file). You can [generate one of these on your own, using your own Mapbox account](https://docs.mapbox.com/api/accounts/tokens) or you can ask Mark Malstrom for a secure link to the Austin Public Library Mapbox API token in the Open Austin Slack.
+You'll need a Mapbox API token to run this project (`VITE_APP_MAPBOX_TOKEN` in your `.env` file). You can [generate one of these on your own, using your own Mapbox account](https://docs.mapbox.com/api/accounts/tokens) or you can ask Mark Malstrom for a secure link to the Austin Public Library Mapbox API token in the [Open Austin Slack](https://open-austin.slack.com/messages).
 
 ## Configuration
 
